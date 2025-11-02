@@ -1,0 +1,46 @@
+# Django & Core
+Django==5.1.4
+djangorestframework==3.16.0
+django-cors-headers==4.7.0
+
+# Authentication & JWT
+djangorestframework-simplejwt==5.5.0
+PyJWT==2.9.0
+
+# Database
+psycopg2-binary==2.9.10
+dj-database-url==2.3.0
+
+# Configuration
+python-decouple==3.8
+
+# Server
+gunicorn==23.0.0
+
+# File Processing
+Pillow==11.2.1
+PyPDF2==3.0.1
+pdfplumber==0.11.4
+pytesseract==0.3.13
+pdf2image==1.17.0
+
+# Audio Generation
+edge-tts==7.2.3
+pydub==0.25.1
+
+# File Storage (Cloudinary)
+cloudinary==1.41.0
+
+# Background Jobs (Celery + Redis)
+celery==5.4.0
+redis==5.2.1
+django-celery-beat==2.7.0
+django-celery-results==2.5.1
+
+# Utilities
+requests==2.32.3
+asgiref==3.8.1
+typing_extensions==4.13.2
+tzdata==2025.2
+sqlparse==0.5.3
+packaging==25.0
